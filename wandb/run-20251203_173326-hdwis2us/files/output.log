@@ -1,0 +1,70 @@
+100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 11/11 [00:32<00:00,  2.96s/it]
+  0%|                                                                                                                                                                          | 0/308 [00:00<?, ?it/s]Could not estimate the number of tokens of the input, floating-point operations will not be computed
+  2%|███▏                                                                                                                                                              | 6/308 [00:18<15:34,  3.09s/it]Traceback (most recent call last):
+  File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/ssd_scratch/cvit/saket5/WhiStress/whistress/training/train.py", line 251, in <module>
+    train_or_evaluate(args)
+  File "/ssd_scratch/cvit/saket5/WhiStress/whistress/training/train.py", line 144, in train_or_evaluate
+    trainer_emphasis.train()
+  File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/site-packages/transformers/trainer.py", line 2240, in train
+    return inner_training_loop(
+  File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/site-packages/transformers/trainer.py", line 2555, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+  File "/ssd_scratch/cvit/saket5/WhiStress/whistress/training/trainer.py", line 57, in training_step
+    loss = super().training_step(model, inputs, num_items_in_batch=num_items_in_batch)
+  File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/site-packages/transformers/trainer.py", line 3745, in training_step
+    loss = self.compute_loss(model, inputs, num_items_in_batch=num_items_in_batch)
+  File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/site-packages/transformers/trainer.py", line 3810, in compute_loss
+    outputs = model(**inputs)
+  File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/site-packages/torch/nn/parallel/distributed.py", line 1643, in forward
+    else self._run_ddp_forward(*inputs, **kwargs)
+  File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/site-packages/torch/nn/parallel/distributed.py", line 1459, in _run_ddp_forward
+    return self.module(*inputs, **kwargs)  # type: ignore[index]
+  File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/ssd_scratch/cvit/saket5/WhiStress/whistress/model/model.py", line 176, in forward
+    labels_head, torch.tensor(list([-100])).to(device)  # 50257, 50362,
+KeyboardInterrupt
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[rank0]:     return _run_code(code, main_globals, None,
+[rank0]:   File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/runpy.py", line 86, in _run_code
+[rank0]:     exec(code, run_globals)
+[rank0]:   File "/ssd_scratch/cvit/saket5/WhiStress/whistress/training/train.py", line 251, in <module>
+[rank0]:     train_or_evaluate(args)
+[rank0]:   File "/ssd_scratch/cvit/saket5/WhiStress/whistress/training/train.py", line 144, in train_or_evaluate
+[rank0]:     trainer_emphasis.train()
+[rank0]:   File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/site-packages/transformers/trainer.py", line 2240, in train
+[rank0]:     return inner_training_loop(
+[rank0]:   File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/site-packages/transformers/trainer.py", line 2555, in _inner_training_loop
+[rank0]:     tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+[rank0]:   File "/ssd_scratch/cvit/saket5/WhiStress/whistress/training/trainer.py", line 57, in training_step
+[rank0]:     loss = super().training_step(model, inputs, num_items_in_batch=num_items_in_batch)
+[rank0]:   File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/site-packages/transformers/trainer.py", line 3745, in training_step
+[rank0]:     loss = self.compute_loss(model, inputs, num_items_in_batch=num_items_in_batch)
+[rank0]:   File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/site-packages/transformers/trainer.py", line 3810, in compute_loss
+[rank0]:     outputs = model(**inputs)
+[rank0]:   File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/site-packages/torch/nn/parallel/distributed.py", line 1643, in forward
+[rank0]:     else self._run_ddp_forward(*inputs, **kwargs)
+[rank0]:   File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/site-packages/torch/nn/parallel/distributed.py", line 1459, in _run_ddp_forward
+[rank0]:     return self.module(*inputs, **kwargs)  # type: ignore[index]
+[rank0]:   File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/ssd_scratch/cvit/saket4/myenv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/ssd_scratch/cvit/saket5/WhiStress/whistress/model/model.py", line 176, in forward
+[rank0]:     labels_head, torch.tensor(list([-100])).to(device)  # 50257, 50362,
+[rank0]: KeyboardInterrupt

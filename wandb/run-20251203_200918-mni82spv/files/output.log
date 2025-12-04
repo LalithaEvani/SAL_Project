@@ -1,0 +1,50 @@
+100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 11/11 [00:33<00:00,  3.03s/it]
+  0%|                                                                                                                                                                          | 0/308 [00:00<?, ?it/s]Trainer: `compute_loss_func` is defined but `labels=None`. Your custom loss function will still be called with labels=None.
+Traceback (most recent call last):
+  File "/ssd_scratch/cvit/saket2/whistress_env/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/ssd_scratch/cvit/saket2/whistress_env/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/ssd_scratch/cvit/saket5/WhiStress/whistress/training/train.py", line 251, in <module>
+    train_or_evaluate(args)
+  File "/ssd_scratch/cvit/saket5/WhiStress/whistress/training/train.py", line 144, in train_or_evaluate
+    trainer_emphasis.train()
+  File "/ssd_scratch/cvit/saket2/whistress_env/lib/python3.10/site-packages/transformers/trainer.py", line 2325, in train
+    return inner_training_loop(
+  File "/ssd_scratch/cvit/saket2/whistress_env/lib/python3.10/site-packages/transformers/trainer.py", line 2674, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+  File "/ssd_scratch/cvit/saket5/WhiStress/whistress/training/trainer.py", line 57, in training_step
+    loss = super().training_step(model, inputs, num_items_in_batch=num_items_in_batch)
+  File "/ssd_scratch/cvit/saket2/whistress_env/lib/python3.10/site-packages/transformers/trainer.py", line 4020, in training_step
+    loss = self.compute_loss(model, inputs, num_items_in_batch=num_items_in_batch)
+  File "/ssd_scratch/cvit/saket2/whistress_env/lib/python3.10/site-packages/transformers/trainer.py", line 4123, in compute_loss
+    loss = self.compute_loss_func(
+  File "/ssd_scratch/cvit/saket2/whistress_env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/ssd_scratch/cvit/saket2/whistress_env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+TypeError: CrossEntropyLoss.forward() got an unexpected keyword argument 'num_items_in_batch'
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/ssd_scratch/cvit/saket2/whistress_env/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[rank0]:     return _run_code(code, main_globals, None,
+[rank0]:   File "/ssd_scratch/cvit/saket2/whistress_env/lib/python3.10/runpy.py", line 86, in _run_code
+[rank0]:     exec(code, run_globals)
+[rank0]:   File "/ssd_scratch/cvit/saket5/WhiStress/whistress/training/train.py", line 251, in <module>
+[rank0]:     train_or_evaluate(args)
+[rank0]:   File "/ssd_scratch/cvit/saket5/WhiStress/whistress/training/train.py", line 144, in train_or_evaluate
+[rank0]:     trainer_emphasis.train()
+[rank0]:   File "/ssd_scratch/cvit/saket2/whistress_env/lib/python3.10/site-packages/transformers/trainer.py", line 2325, in train
+[rank0]:     return inner_training_loop(
+[rank0]:   File "/ssd_scratch/cvit/saket2/whistress_env/lib/python3.10/site-packages/transformers/trainer.py", line 2674, in _inner_training_loop
+[rank0]:     tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+[rank0]:   File "/ssd_scratch/cvit/saket5/WhiStress/whistress/training/trainer.py", line 57, in training_step
+[rank0]:     loss = super().training_step(model, inputs, num_items_in_batch=num_items_in_batch)
+[rank0]:   File "/ssd_scratch/cvit/saket2/whistress_env/lib/python3.10/site-packages/transformers/trainer.py", line 4020, in training_step
+[rank0]:     loss = self.compute_loss(model, inputs, num_items_in_batch=num_items_in_batch)
+[rank0]:   File "/ssd_scratch/cvit/saket2/whistress_env/lib/python3.10/site-packages/transformers/trainer.py", line 4123, in compute_loss
+[rank0]:     loss = self.compute_loss_func(
+[rank0]:   File "/ssd_scratch/cvit/saket2/whistress_env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/ssd_scratch/cvit/saket2/whistress_env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]: TypeError: CrossEntropyLoss.forward() got an unexpected keyword argument 'num_items_in_batch'

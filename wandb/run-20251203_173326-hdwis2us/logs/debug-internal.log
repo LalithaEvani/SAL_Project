@@ -1,0 +1,12 @@
+{"time":"2025-12-03T17:33:26.83011387+05:30","level":"INFO","msg":"stream: starting","core version":"0.21.0"}
+{"time":"2025-12-03T17:33:27.619605424+05:30","level":"INFO","msg":"stream: created new stream","id":"hdwis2us"}
+{"time":"2025-12-03T17:33:27.619674964+05:30","level":"INFO","msg":"stream: started","id":"hdwis2us"}
+{"time":"2025-12-03T17:33:27.619697134+05:30","level":"INFO","msg":"writer: Do: started","stream_id":"hdwis2us"}
+{"time":"2025-12-03T17:33:27.619722901+05:30","level":"INFO","msg":"handler: started","stream_id":"hdwis2us"}
+{"time":"2025-12-03T17:33:27.619765758+05:30","level":"INFO","msg":"sender: started","stream_id":"hdwis2us"}
+{"time":"2025-12-03T17:34:27.296229681+05:30","level":"INFO","msg":"stream: closing","id":"hdwis2us"}
+{"time":"2025-12-03T17:34:28.244754229+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-03T17:34:28.671391504+05:30","level":"INFO","msg":"handler: closed","stream_id":"hdwis2us"}
+{"time":"2025-12-03T17:34:28.671424674+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":"hdwis2us"}
+{"time":"2025-12-03T17:34:28.671460991+05:30","level":"INFO","msg":"sender: closed","stream_id":"hdwis2us"}
+{"time":"2025-12-03T17:34:28.671526378+05:30","level":"INFO","msg":"stream: closed","id":"hdwis2us"}
