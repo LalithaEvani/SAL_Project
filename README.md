@@ -1,6 +1,6 @@
 # SAL_Project
 Based on WHISTRESS: Enriching Transcriptions with Sentence Stress Detection
 
-* The code contains the original paper code along with some modifications to span it across GPUs to be able to train WHISPER-small.en
-* The code also contains Prosodic Information Analysis Using Random Forest Probing
+* “This repository extends the original WHISTRESS code with model-parallel support, allowing Whisper-small.en to be spread across multiple GPUs for memory compatibility."
+* We perform Prosodic Information Analysis Using Random Forest Probing which can be found in the codebase.
 * We apply various layer aggregation techniques to improve the generalization performance of the model.
